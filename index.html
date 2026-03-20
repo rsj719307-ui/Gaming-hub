@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scrims Tournament</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h1>🎮 Scrims Hub</h1>
+</nav>
+
+<section class="hero">
+  <h2>Join Custom Scrims</h2>
+  <p>Register your team now</p>
+  <button onclick="openForm()">Register Team</button>
+</section>
+
+<!-- REGISTRATION FORM -->
+<div class="form-box" id="formBox">
+  <h2>Team Registration</h2>
+  
+  <input type="text" id="teamName" placeholder="Team Name">
+  <textarea id="players" placeholder="Enter Player Mentions (4 players)"></textarea>
+  
+  <button onclick="registerTeam()">Submit</button>
+  <button onclick="closeForm()">Close</button>
+</div>
+
+<!-- SLOT LIST -->
+<section class="slots">
+  <h2>Registered Teams</h2>
+  <ul id="teamList"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
